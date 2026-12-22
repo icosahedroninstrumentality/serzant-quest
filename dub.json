@@ -1,0 +1,14 @@
+{
+	"description": "Game",
+	"dependencies": {
+		"bindbc-opengl": "~>1.1.2",
+		"glfw-d": "~>1.1.2",
+		"jitkernel": "~>2026.22.2"
+	},
+	"authors": [
+		"<icosahedroninstrumentality@proton.me>"
+	],
+	"copyright": "Copyright © 2026, <icosahedroninstrumentality@proton.me>",
+	"license": "ISC",
+	"name": "serzant-quest"
+}
