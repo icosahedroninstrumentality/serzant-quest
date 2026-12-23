@@ -1,3 +1,3 @@
-module material;
+module serzant.material;
 
-public import material.glass;
+public import serzant.material.glass;

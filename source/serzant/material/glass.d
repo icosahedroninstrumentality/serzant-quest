@@ -1,8 +1,6 @@
-module material.glass;
+module serzant.material.glass;
 
-import jitkernel;
-import shape;
-import shape.depth;
+import serzant;
 
 public struct Glass {
 	public Vector2 position;
