@@ -61,10 +61,11 @@ public static class Window {
 		int w, h;
 		double x, y;
 		glfwGetFramebufferSize(handle, &w, &h);
+		glfwGetCursorPos(handle, &x, &y);
+		y = h - y;
 		size.x = Radian(w);
 		size.y = Radian(h);
 		glViewport(0, 0, w, h);
-		glfwGetCursorPos(handle, &x, &y);
 		cursor.x = Radian(x);
 		cursor.y = Radian(y);
 		if (Texture.screen is null || Texture.screen.size != size) {
