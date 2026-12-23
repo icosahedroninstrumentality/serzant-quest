@@ -31,7 +31,8 @@ public static class Window {
 		glfwSwapInterval(1); // Enable VSync
 		
 		GLSupport glstatus = loadOpenGL();
-		if (glstatus == GLSupport.badLibrary || glstatus == GLSupport.noLibrary) throw new Error("Couldn't load any compatible version of OpenGL!");
+		if (glstatus == GLSupport.badLibrary || glstatus == GLSupport.noLibrary)
+			throw new Error("Couldn't load any compatible version of OpenGL!");
 		if (glstatus == GLSupport.noContext) throw new Error("Missing OpenGL context!");
 
 		string[] extensions = glGetString(GL_EXTENSIONS).to!string.split;
