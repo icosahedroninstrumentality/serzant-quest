@@ -10,5 +10,16 @@
 	],
 	"copyright": "Copyright © 2026, <icosahedroninstrumentality@proton.me>",
 	"license": "ISC",
-	"name": "serzant-quest"
+	"name": "serzant-quest",
+	"sourceFiles": [
+		"stb_impl.o"
+	],
+	"versions": [
+		"GL_33"
+	],
+	"libs": [
+		"opengl",
+		"glfw"
+	],
+	"buildOptions": ["releaseMode", "optimize", "inline"]
 }
