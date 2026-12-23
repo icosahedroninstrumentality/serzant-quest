@@ -8,7 +8,10 @@ public T calculateShapeBlob (T, K) (K k, T sample, T center, T radius, T corner)
 }
 
 public Radian calculateShapeBlobSolution (T, K) (K k, T center, T radius, T corner, T sample, string dimension) {
-	static assert(is(T == Vector2) || is(T == Vector3) || is(T == Vector4), "calculateShapeBlobSolution requires T to be Vector2, Vector3 or Vector4");
+	static assert(
+		is(T == Vector2) || is(T == Vector3) || is(T == Vector4),
+		"calculateShapeBlobSolution requires T to be Vector2, Vector3 or Vector4"
+	);
 
 	enum dimensions = is(T == Vector2) ? 2 : is(T == Vector3) ? 3 : 4;
 
