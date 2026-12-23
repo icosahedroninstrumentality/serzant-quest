@@ -4,7 +4,7 @@ import serzant;
 
 public abstract class Resource {
 	private __gshared ubyte[] moaiAngry_ =
-	cast(immutable ubyte[]) import("pexels-anthony-s-images-407277901-14945247.jpg");
+	cast(ubyte[]) import("pexels-anthony-s-images-407277901-14945247.jpg");
 	public __gshared Image moaiAngry;
 	
 	static void load () {
