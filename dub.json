@@ -21,5 +21,6 @@
 		"opengl",
 		"glfw"
 	],
+	"stringImportPaths": ["source/serzant/resource"],
 	"buildOptions": ["releaseMode", "optimize", "inline"]
 }

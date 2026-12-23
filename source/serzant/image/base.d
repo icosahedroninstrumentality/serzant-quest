@@ -1,6 +1,6 @@
-module image.base;
+module serzant.image.base;
 
-import image;
+import serzant.image;
 import jitkernel;
 import bindbc.opengl;
 import std.string;
@@ -36,13 +36,14 @@ public class Image {
 		glBindTexture(GL_TEXTURE_2D, 0);
 	}
 	
+	this () {}
 	this (string path) {
 		string norm = path.toLower();
 		if (
 			norm.endsWith(".png")
 			|| norm.endsWith(".jpg")
 		) {
-			loadImageSTB(this, path);
+			loadImageSTB(path, this);
 		}
 	}
 }

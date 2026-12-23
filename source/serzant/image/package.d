@@ -1,4 +1,4 @@
-module image;
+module serzant.image;
 
-public import image.base;
-public import image.stb;
+public import serzant.image.base;
+public import serzant.image.stb;
