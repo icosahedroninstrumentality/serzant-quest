@@ -47,7 +47,10 @@ public struct Glass {
 			auto mask = calculateShapeMask(k, distance.component!"z", aliasFactor);
 			auto curvature = k.pow(distance.component!"z", Radian(2));
 			auto depth = k.one - curvature;
-			auto grad = k.compose(distance.component!"x" - distance.component!"z", distance.component!"y" - distance.component!"z");
+			auto grad = k.compose(
+				distance.component!"x" - distance.component!"z",
+				distance.component!"y" - distance.component!"z"
+			);
 			auto direction = k.normalize(grad + k.epsilon);
 			auto offsetRefraction = direction * curvature * corner * pixel * k.two;
 			auto offsetReflection = direction * depth * corner * pixel * k.two;

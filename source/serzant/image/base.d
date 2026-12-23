@@ -32,7 +32,17 @@ public class Image {
 		texture.use();
 		glBindTexture(GL_TEXTURE_2D, texture.id);
 		glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
-		glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, cast (int) (resolution.x.raw), cast (int) (resolution.y.raw), GL_RGBA, type, data);
+		glTexSubImage2D(
+			GL_TEXTURE_2D,
+			0,
+			0,
+			0,
+			cast (int) (resolution.x.raw),
+			cast (int) (resolution.y.raw),
+			GL_RGBA,
+			type,
+			data,
+		);
 		glBindTexture(GL_TEXTURE_2D, 0);
 	}
 	
